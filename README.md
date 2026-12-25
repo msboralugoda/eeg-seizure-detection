@@ -3,11 +3,8 @@
 Patient-independent seizure detection on pediatric scalp EEG, using the [CHB-MIT Scalp EEG
 Database](https://physionet.org/content/chbmit/1.0.0/). Rare-event detection under severe class
 imbalance (0.24% of windows are seizure activity), evaluated with leave-one-patient-out
-cross-validation and clinically meaningful metrics (event-level sensitivity, false alarms/hour),
-not just accuracy or AUROC.
+cross-validation and clinically meaningful metrics (event-level sensitivity, false alarms/hour).
 
-Second project in my biomedical signal processing / ML portfolio, after a wearable stress
-detection project on [WESAD](https://github.com/msboralugoda/wesad-stress-detection).
 
 ## Dataset
 
