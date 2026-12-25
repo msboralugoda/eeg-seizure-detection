@@ -315,15 +315,6 @@ after the first replication.
   Random Forest's training time scaled badly with dataset size after already losing time to it.
   Fitting 300 trees on over a million rows per fold, twelve times, is not necessary when the
   interictal class can be subsampled with no loss of signal from the (always kept) seizure windows.
-- Treat "Save Version, Save and Run All" as the default for anything over about 10-15 minutes from
-  the very first run, not after losing a few hours of an interactive session to a laptop going to
-  sleep. Interactive Kaggle sessions are genuinely useful for quick iteration, but their working
-  directory isn't saved anywhere unless committed.
-- Add per-step checkpointing earlier. It ended up paying for itself directly: because feature
-  extraction and per-fold results were cached to disk as they completed, investigating the two weak
-  patients afterward took a few minutes of retraining from cached features instead of a full
-  multi-hour pipeline rerun. The same pattern let me diagnose and fix the chb24 scaler bug in
-  minutes rather than hours.
 - When a fallback for a rare edge case returns a placeholder value instead of failing loudly, treat
   that as a bug waiting to happen, not a safe default. The chb24 scaler issue above existed because
   a "zero usable files" case silently returned a no-op scaler instead of raising; a loud failure
