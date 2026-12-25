@@ -46,8 +46,7 @@ Mean across 12 leave-one-patient-out folds:
 - SSL's worse mean false-alarm rate is concentrated almost entirely in that same degenerate patient
   (chb06); excluding it, SSL's FA/hour (~2.4) is in line with the non-SSL CNN.
 
-Full per-patient breakdowns, the debugging narratives (including a real scaler bug that produced
-an impossible-looking result), and engineering notes are in **[docs/FINDINGS.md](docs/FINDINGS.md)**.
+Full per-patient breakdowns, the debugging narratives, and engineering notes are in **[docs/FINDINGS.md](docs/FINDINGS.md)**.
 
 ## Limitations
 
