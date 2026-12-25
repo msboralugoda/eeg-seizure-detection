@@ -11,7 +11,7 @@ cross-validation and clinically meaningful metrics (event-level sensitivity, fal
 22 pediatric patients with intractable seizures, scalp EEG at 256 Hz, bipolar 10-20 montage. I
 restricted to the 12 patients with 23-channel recordings, at least 3 seizures, and all files
 present — 319 files, 78 seizures, 24.79 GB — to get a consistent-enough subset for a meaningful
-leave-one-patient-out evaluation on free-tier compute.
+leave-one-patient-out evaluation on low compute.
 
 ## Method
 
