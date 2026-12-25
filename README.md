@@ -72,12 +72,12 @@ See `docs/FINDINGS.md` for the full limitations list and the reasoning behind ea
 
 - `notebooks/01`–`02`, `chbmit_seizure_detection_stage1_2_combined`: data discovery/manifest and
   the classical baseline.
-- `notebooks/03`, `05`: lightweight diagnostic notebooks (reuse cached data, no raw reprocessing).
+- `notebooks/03`, `05`: lightweight diagnostic notebooks.
 - `notebooks/04`: deep CNN stage. `notebooks/06`: self-supervised pretraining + fine-tuning stage.
 - `scripts/build_*.py`: each assembles its corresponding notebook's cells from ordinary,
   ast-parseable Python functions, which is what makes the tests below possible.
 - `tests/`: regression test for the chb24 scaler bug, unit tests for the SSL components, and a
-  full synthetic end-to-end test of the SSL notebook (CPU only, no GPU/dataset needed).
+  full synthetic end-to-end test of the SSL notebook.
 
 ## Reproducing
 
