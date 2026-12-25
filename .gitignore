@@ -1,0 +1,22 @@
+# Data and derived caches (large; regenerate by running the notebooks against
+# the CHB-MIT dataset, see README > Reproducing)
+out/
+*.npy
+*.npz
+*.edf
+data/
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
